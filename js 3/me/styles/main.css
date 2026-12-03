@@ -1,0 +1,136 @@
+body {
+    background-color: rgb(124, 209, 205);
+    color: #222;
+    margin: 0;
+    padding: 0;
+}
+
+
+h1, h2, h3, h4, p, body {
+    font-family: 'Raleway Light', Helvetica, sans-serif;
+font-weight: lighter;
+color: black
+
+}
+
+@font-face {
+   font-family:'Raleway Light';
+   src: url(fonts/Raleway-Light.woff2), url(fonts/Raleway-Light.woff);
+font-weight: lighter
+}
+
+
+
+h1 {
+    font-size: 36px;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 25px;
+    margin: 0;
+    padding: 15px;
+    background-color: #663399;
+}
+
+
+a:link {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+a:visited {
+    color: #663399;
+}
+
+a:hover {
+    color: #ff6600;
+    text-decoration: underline;
+}
+
+a:active {
+    color: #cc0000;
+}
+
+
+.highlight {
+    background-color: #fff3a6;
+    padding: 10px;
+    border-left: 5px solid #e6b800;
+}
+
+
+.hanne-selfie {
+    border: 3.5px solid #663399;
+    border-radius: 3%;
+    padding: 0%;
+    margin: 20px auto;
+    max-width: 400px;
+}
+
+
+.van-photo {
+    width: 250px;
+    height: auto;
+    border-radius: 50%;
+    display: block;
+    margin: 20px auto;
+}
+
+.radio-photo {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 5px;
+    border: 3px solid #663399;;
+    border-radius: 30px;
+    margin: 20px auto;
+
+    background: linear-gradient(135deg, #e5c0de, #a7a7de, #a2ebeb);
+    padding: 10px;
+    box-shadow: 0 0 25px #e7e5e7;
+}
+
+.topster {
+    flex-direction: row;
+    border-radius: 3px;
+    border-color: chocolate;
+    border-width: 3px;
+}
+.logo-link {
+    display: inline-block;
+    width: 85px;
+    color: #b22222;
+    text-decoration: none;
+    line-height: 0;
+    transition: color 0.2s ease;
+}
+
+.site-logo {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+.logo-link:hover {
+    color: #ff69b4;
+}
+.logo-link:active {
+    color: #800000;
+}
+
+
+.logo-link:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+}
